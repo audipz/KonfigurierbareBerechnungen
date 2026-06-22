@@ -1,4 +1,8 @@
 package de.graube.finanzplanabschluss.transferobjects;
 
-public class CalculationRunResponse {
+import java.util.List;
+import java.util.UUID;
+
+public record CalculationRunResponse(UUID runId, String status, String scenarioCode,
+                                     List<CalculationResultItemResponse> results) {
 }

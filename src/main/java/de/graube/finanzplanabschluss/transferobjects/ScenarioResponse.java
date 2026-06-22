@@ -1,4 +1,4 @@
 package de.graube.finanzplanabschluss.transferobjects;
 
-public class ScenarioResponse {
+public record ScenarioResponse(String code, String name, String description, boolean active) {
 }

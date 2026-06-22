@@ -1,0 +1,28 @@
+<main class="page">
+  <section class="hero mat-elevation-z2">
+    <div>
+      <h1>{{ state.title }}</h1>
+      <p class="subtitle">{{ state.subtitle }}</p>
+    </div>
+    <nav class="hero-actions">
+      <a mat-stroked-button routerLink="/config" routerLinkActive="active-link">Konfiguration</a>
+      <a mat-stroked-button routerLink="/editor" routerLinkActive="active-link">Datentypen & Formeln</a>
+      <a mat-stroked-button routerLink="/calculate" routerLinkActive="active-link">Berechnung</a>
+    </nav>
+  </section>
+
+  @if (state.error()) {
+    <mat-card class="status error">
+      <mat-card-content>{{ state.error() }}</mat-card-content>
+    </mat-card>
+  }
+
+  @if (state.info()) {
+    <mat-card class="status info">
+      <mat-card-content>{{ state.info() }}</mat-card-content>
+    </mat-card>
+  }
+
+  <router-outlet></router-outlet>
+</main>
+

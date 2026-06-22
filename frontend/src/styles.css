@@ -1,0 +1,15 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #eef2f8;
+}
+
+body {
+  color: #172033;
+}
+
+a {
+  color: inherit;
+}

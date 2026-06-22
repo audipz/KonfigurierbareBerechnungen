@@ -1,4 +1,9 @@
 package de.graube.finanzplanabschluss.transferobjects;
 
-public class CalculationModelUpdateRequest {
+import jakarta.validation.constraints.NotBlank;
+
+public record CalculationModelUpdateRequest(
+        @NotBlank String name,
+        String description
+) {
 }
